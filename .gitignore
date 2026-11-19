@@ -1,0 +1,27 @@
+# Environment variables for all the three Apps
+.env/
+
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+#Python/django
+myenv/
+venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+media/
+
+#For React Node
+node_modules/
+dist/
+build/
+.DS_Store
+
+FoodBackend/firebase-api.json
+FoodDelivery/public/firebase-messaging-sw.js
+FoodDelivery/src/services
+FoodAdmin/src/services
